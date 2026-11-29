@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Productos</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>Productos</h1>
+    <div>
+      <span id="usuario"></span>
+      <button id="btn-salir" type="button">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="caja ancha">
+    <p id="mensaje" class="mensaje"></p>
+
+    <h2 id="titulo-form">Nuevo producto</h2>
+    <form id="form-producto">
+      <input type="hidden" id="producto-id">
+      <label for="nombre">Nombre</label>
+      <input type="text" id="nombre">
+      <label for="descripcion">Descripción</label>
+      <input type="text" id="descripcion">
+      <label for="precio">Precio</label>
+      <input type="number" id="precio" step="0.01" min="0">
+      <label for="stock">Stock</label>
+      <input type="number" id="stock" min="0" value="0">
+      <label for="categoria">Categoría</label>
+      <input type="text" id="categoria" value="General">
+      <button type="submit" id="btn-guardar">Guardar</button>
+      <button type="button" id="btn-cancelar" class="gris" hidden>Cancelar</button>
+    </form>
+
+    <h2>Lista de productos</h2>
+    <table>
+      <thead>
+        <tr><th>Nombre</th><th>Descripción</th><th>Precio</th><th>Stock</th><th>Categoría</th><th>Creado por</th><th>Acciones</th></tr>
+      </thead>
+      <tbody id="tabla"></tbody>
+    </table>
+  </main>
+  <script src="/js/productos.js"></script>
+</body>
+</html>

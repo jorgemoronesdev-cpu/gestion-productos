@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Productos - Acceso</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main class="caja">
+    <h1>Gestión de Productos</h1>
+    <p id="mensaje" class="mensaje"></p>
+
+    <section id="seccion-login">
+      <h2>Iniciar sesión</h2>
+      <form id="form-login">
+        <label for="login-correo">Correo</label>
+        <input type="email" id="login-correo" required>
+        <label for="login-password">Contraseña</label>
+        <input type="password" id="login-password" required>
+        <button type="submit">Entrar</button>
+      </form>
+      <p>¿No tienes cuenta? <a href="#" id="ir-registro">Regístrate</a></p>
+    </section>
+
+    <section id="seccion-registro" hidden>
+      <h2>Crear cuenta</h2>
+      <form id="form-registro">
+        <label for="reg-nombre">Nombre</label>
+        <input type="text" id="reg-nombre" required>
+        <label for="reg-correo">Correo</label>
+        <input type="email" id="reg-correo" required>
+        <label for="reg-password">Contraseña (mínimo 6 caracteres)</label>
+        <input type="password" id="reg-password" required>
+        <button type="submit">Registrarme</button>
+      </form>
+      <p>¿Ya tienes cuenta? <a href="#" id="ir-login">Inicia sesión</a></p>
+    </section>
+  </main>
+  <script src="/js/login.js"></script>
+</body>
+</html>
